@@ -1,0 +1,38 @@
+{
+  "author": "Milena Bressan",
+  "background_color": "#fdf8ee",
+  "categories": [
+    "health",
+    "lifestyle"
+  ],
+  "description": "Diario alimentare semplice, ideato e creato da Milena Bressan: pasti, calorie, acqua, movimento e misure.",
+  "dir": "ltr",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "icons": [
+    {
+      "src": "metro-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "metro-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "id": "./",
+  "lang": "it",
+  "name": "Il Mio Diario Alimentare",
+  "orientation": "portrait",
+  "prefer_related_applications": false,
+  "scope": "./",
+  "short_name": "Il Mio Diario",
+  "start_url": "./",
+  "theme_color": "#0e4d54"
+}
